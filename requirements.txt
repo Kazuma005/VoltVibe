@@ -1,0 +1,5 @@
+paho-mqtt>=2.1.0
+streamlit>=1.40.0
+numpy
+pandas
+plotly
